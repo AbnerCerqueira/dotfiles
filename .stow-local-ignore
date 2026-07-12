@@ -6,3 +6,6 @@ bun.lock
 .gitattributes
 .gitignore
 .git
+# kitty: diretório real mantido para current-theme.conf (gerado por Noctalia).
+# kitty.conf e themes/ são symlinks individuais para o dotfiles.
+.config/kitty

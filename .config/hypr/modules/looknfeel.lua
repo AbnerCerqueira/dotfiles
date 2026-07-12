@@ -1,16 +1,10 @@
 -- Refer to https://wiki.hypr.land/Configuring/Basics/Variables/
-local colors = require('themes.colors-matugen')
 
 local general = {
     gaps_in = 4,
     gaps_out = 6,
 
     border_size = 2,
-
-    col = {
-        active_border = colors.primary,
-        inactive_border = colors.on_primary,
-    },
 
     -- Set to true to enable resizing windows by clicking and dragging on borders and gaps
     resize_on_border = true,
@@ -33,15 +27,15 @@ local decoration = {
         enabled = true,
         range = 4,
         render_power = 3,
-        color = 'rgba(1a1a1aee)'
+        color = 0xee1a1a1a,
     },
 
     blur             = {
-        enabled = false,
+        enabled = true,
         size = 3,
-        passes = 1,
-        vibrancy = 0.1696
-    }
+        passes = 2,
+        vibrancy = 0.1696,
+    },
 }
 
 local dwindle = {
@@ -54,26 +48,12 @@ local master = {
 }
 
 local group = {
-    col = {
-        border_active = colors.secondary,
-        border_inactive = colors.on_secondary,
-        border_locked_active = colors.tertiary,
-        border_locked_inactive = colors.on_tertiary,
-    },
-
     groupbar = {
         font_size = 0,
         height = 3,
         rounding = 10,
         rounding_power = 10,
         gradients = true,
-
-        col = {
-            active = colors.secondary,
-            inactive = colors.on_secondary,
-            locked_active = colors.tertiary,
-            locked_inactive = colors.on_tertiary,
-        },
     },
 }
 

@@ -1,7 +1,7 @@
 -- See https://wiki.hypr.land/Configuring/Basics/Window-Rules/
 -- and https://wiki.hypr.land/Configuring/Basics/Workspace-Rules/
 
-local colors = require('themes.colors-matugen')
+local static_color = '#ff0000'
 
 hl.window_rule({
     name = 'border-color-float-window',
@@ -16,16 +16,7 @@ hl.window_rule({
         fullscreen = true,
     },
 
-    border_color = colors.tertiary,
-})
-
-hl.window_rule({
-    name = 'center-rofi',
-    match = {
-        title = '^(rofi - drun)$',
-    },
-
-    center = true,
+    border_color = static_color,
 })
 
 hl.layer_rule({
@@ -100,4 +91,21 @@ hl.window_rule({
     },
 
     workspace = 'special:magic',
+})
+
+hl.window_rule({
+    match = { class = "dev.noctalia.Noctalia" },
+    float = true,
+    size = { 1080, 920 },
+})
+
+hl.layer_rule({
+    name = "noctalia",
+    match = {
+        namespace = "^noctalia-(bar-.+|notification|dock|panel|attached-panel|osd)$",
+    },
+    no_anim = true,
+    ignore_alpha = 0.5,
+    blur = true,
+    blur_popups = true,
 })

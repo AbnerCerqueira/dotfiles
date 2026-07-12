@@ -1,7 +1,8 @@
 local main_mod = 'SUPER' -- Sets "Windows" key as main modifier
 local terminal = 'kitty'
 local file_manager = 'nautilus'
-local menu = 'rofi -show drun'
+local menu = 'noctalia msg panel-toggle launcher'
+local ipc = 'noctalia msg '
 
 hl.bind(main_mod .. ' + return', hl.dsp.exec_cmd(terminal))
 hl.bind(main_mod .. ' + Q', hl.dsp.window.close())
@@ -17,12 +18,11 @@ hl.bind(main_mod .. ' + n', hl.dsp.window.cycle_next())
 hl.bind(main_mod .. ' + n', hl.dsp.window.bring_to_top())
 
 hl.bind(main_mod .. ' + CTRL + SHIFT + S', hl.dsp.exec_cmd('hyprshot -m region --clipboard-only'))
-hl.bind(main_mod .. ' + CTRL + SHIFT + C', hl.dsp.exec_cmd('hyprshot -m region'))
-hl.bind(main_mod .. ' + CTRL + SHIFT + T', hl.dsp.exec_cmd('hyprshot -m output'))
-hl.bind(main_mod .. ' + SHIFT + V', hl.dsp.exec_cmd('cliphist list | rofi -dmenu | cliphist decode | wl-copy'))
-hl.bind(main_mod .. ' + SHIFT + L', hl.dsp.exec_cmd('hyprlock'))
-hl.bind(main_mod .. ' + TAB', hl.dsp.exec_cmd('swaync-client -t sw'))
-hl.bind(main_mod .. ' + SHIFT + W', hl.dsp.exec_cmd('$HOME/dotfiles/scripts/select-script.lua'))
+hl.bind('F12', hl.dsp.exec_cmd('hyprshot -m output -m active --clipboard-only'))
+hl.bind(main_mod .. ' + SHIFT + V', hl.dsp.exec_cmd(ipc .. 'panel-toggle clipboard'))
+hl.bind(main_mod .. ' + SHIFT + L', hl.dsp.exec_cmd(ipc .. 'session lock'))
+hl.bind(main_mod .. ' + TAB', hl.dsp.exec_cmd(ipc .. 'panel-toggle control-center'))
+hl.bind(main_mod .. ' + comma', hl.dsp.exec_cmd(ipc .. 'settings-toggle'))
 
 -- groups
 hl.bind(main_mod .. ' + G', hl.dsp.group.toggle())
@@ -76,22 +76,11 @@ hl.bind(main_mod .. ' + mouse:272', hl.dsp.window.drag(), { mouse = true })
 hl.bind(main_mod .. ' + mouse:273', hl.dsp.window.resize(), { mouse = true })
 
 -- laptop multimedia keys for volume and LCD brightness
-hl.bind('XF86AudioRaiseVolume', hl.dsp.exec_cmd('wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%+'),
-    { locked = true, repeating = true })
-hl.bind('XF86AudioLowerVolume', hl.dsp.exec_cmd('wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-'),
-    { locked = true, repeating = true })
-hl.bind('XF86AudioMute', hl.dsp.exec_cmd('wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle'),
-    { locked = true, repeating = true })
-hl.bind('XF86AudioMicMute', hl.dsp.exec_cmd('wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle'),
-    { locked = true, repeating = true })
-hl.bind('XF86MonBrightnessUp', hl.dsp.exec_cmd('brightnessctl s 10%+'), { locked = true, repeating = true })
-hl.bind('XF86MonBrightnessDown', hl.dsp.exec_cmd('brightnessctl s 10%-s'), { locked = true, repeating = true })
-
--- requires playerctl
-hl.bind('XF86AudioNext', hl.dsp.exec_cmd('playerctl next'), { locked = true })
-hl.bind('XF86AudioPause', hl.dsp.exec_cmd('playerctl play-pause'), { locked = true })
-hl.bind('XF86AudioPlay', hl.dsp.exec_cmd('playerctl play-pause'), { locked = true })
-hl.bind('XF86AudioPrev', hl.dsp.exec_cmd('playerctl previous'), { locked = true })
+hl.bind('XF86AudioRaiseVolume', hl.dsp.exec_cmd(ipc .. 'volume-up'))
+hl.bind('XF86AudioLowerVolume', hl.dsp.exec_cmd(ipc .. 'volume-down'))
+hl.bind('XF86AudioMute', hl.dsp.exec_cmd(ipc .. 'volume-mute'))
+hl.bind('XF86MonBrightnessUp', hl.dsp.exec_cmd(ipc .. 'brightness-up'))
+hl.bind('XF86MonBrightnessDown', hl.dsp.exec_cmd(ipc .. 'brightness-down'))
 
 -- will switch to a submap called resize
 hl.bind('ALT + R', hl.dsp.submap('resize'))

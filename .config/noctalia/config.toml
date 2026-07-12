@@ -1,0 +1,52 @@
+[wallpaper]
+enabled = true
+directory = "/home/pessoal/dotfiles/wallpapers"
+transition = ["fade"]
+transition_duration = 1500
+
+[bar.default]
+font_family = "JetBrains Mono SemiBold"
+margin_ends = 3
+widget_spacing = 12
+
+[control_center]
+width = 800
+
+[notification]
+enable_daemon = true
+layer = "top"
+
+[lockscreen]
+enabled = true
+blurred_desktop = true
+
+[idle]
+pre_action_fade_seconds = 2.0
+
+[idle.behavior.lock]
+timeout = 300
+action = "lock"
+enabled = true
+
+[idle.behavior.screen-off]
+timeout = 660
+action = "screen_off"
+enabled = true
+
+[idle.behavior.suspend]
+timeout = 900
+actions = "lock_and_suspend"
+
+[shell]
+font_family = "JetBrains Mono SemiBold"
+
+[theme.templates]
+enable_builtin_templates = true
+builtin_ids = ["btop", "cava", "gtk3", "gtk4", "hyprland", "kitty", "qt"]
+enable_community_templates = true
+community_ids = ["vscode", "spicetify"]
+
+[theme.templates.user.opencode]
+input_path = "$XDG_CONFIG_HOME/noctalia/templates/opencode.json"
+output_path = "$XDG_CONFIG_HOME/opencode/themes/noctalia.json"
+post_hook = "opencode theme set noctalia || true"

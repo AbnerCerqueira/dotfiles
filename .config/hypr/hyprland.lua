@@ -37,3 +37,6 @@ require('modules.binds')
 ---- WINDOWS AND WORKSPACES ----
 --------------------------------
 require('modules.windowsnworkspaces')
+
+-- For Noctalia Color templates
+require("noctalia").apply_theme()
