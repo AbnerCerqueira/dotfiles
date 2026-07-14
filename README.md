@@ -14,5 +14,4 @@
 
 ---
 
-![img1](./assets/print1.png)
-![img2](./assets/print2.png)
+![img1](./assets/image.png)
