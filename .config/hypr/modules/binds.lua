@@ -1,5 +1,5 @@
 local main_mod = 'SUPER' -- Sets "Windows" key as main modifier
-local terminal = 'kitty'
+local terminal = 'GTK_IM_MODULE=simple ghostty'
 local file_manager = 'nautilus'
 local menu = 'noctalia msg panel-toggle launcher'
 local ipc = 'noctalia msg '
