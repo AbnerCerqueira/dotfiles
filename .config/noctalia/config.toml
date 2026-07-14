@@ -4,10 +4,14 @@ directory = "/home/pessoal/dotfiles/wallpapers"
 transition = ["fade"]
 transition_duration = 1500
 
+[accessibility]
+ui_scale = 1.1000000089406967
+
 [bar.default]
 font_family = "JetBrains Mono SemiBold"
 margin_ends = 3
-widget_spacing = 12
+scale = 1.1000000089406967
+widget_spacing = 10
 
 [control_center]
 width = 800
