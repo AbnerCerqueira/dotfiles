@@ -18,7 +18,7 @@ hl.bind(main_mod .. ' + n', hl.dsp.window.cycle_next())
 hl.bind(main_mod .. ' + n', hl.dsp.window.bring_to_top())
 
 hl.bind(main_mod .. ' + CTRL + SHIFT + S', hl.dsp.exec_cmd('hyprshot -m region --clipboard-only'))
-hl.bind('F12', hl.dsp.exec_cmd('hyprshot -m output -m active --clipboard-only'))
+hl.bind(main_mod .. '+ F12', hl.dsp.exec_cmd('hyprshot -m output -m active --clipboard-only'))
 hl.bind(main_mod .. ' + SHIFT + V', hl.dsp.exec_cmd(ipc .. 'panel-toggle clipboard'))
 hl.bind(main_mod .. ' + SHIFT + L', hl.dsp.exec_cmd(ipc .. 'session lock'))
 hl.bind(main_mod .. ' + TAB', hl.dsp.exec_cmd(ipc .. 'panel-toggle control-center'))
