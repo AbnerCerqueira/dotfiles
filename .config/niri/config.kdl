@@ -1,0 +1,76 @@
+spawn-at-startup "noctalia"
+spawn-at-startup "google-chrome-stable"
+spawn-at-startup "spotify-launcher"
+spawn-at-startup "openrgb -p ~/.config/OpenRGB/nsei.or"
+
+environment {
+    GTK_IM_MODULE "simple"
+    ELECTRON_OZONE_PLATFORM_HINT "auto"
+}
+
+layout {
+    gaps 8
+
+    center-focused-column "never"
+
+    preset-column-widths {
+        proportion 0.33333
+        proportion 0.5
+        proportion 0.66667
+    }
+
+    preset-window-heights {
+        proportion 0.33333
+        proportion 0.5
+        proportion 0.66667
+    }
+
+    default-column-width { proportion 0.5; }
+
+    focus-ring {
+        on
+        width 2
+    }
+
+    border {
+        off
+        width 2
+    }
+
+    shadow {
+        on
+        draw-behind-window true
+        softness 15
+        spread 5
+        offset x=0 y=5
+        color "#0007"
+    }
+
+    tab-indicator {
+        on
+        place-within-column
+        gap 5
+        width 6
+        gaps-between-tabs 6
+        corner-radius 5
+    }
+}
+
+hotkey-overlay {
+    // skip-at-startup
+}
+
+prefer-no-csd
+screenshot-path "~/Imagens/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+
+debug {
+  // Allows notification actions and window activation from Noctalia.
+  honor-xdg-activation-with-invalid-serial
+  skip-cursor-only-updates-during-vrr
+}
+
+include "input.kdl"
+include "output.kdl"
+include "binds.kdl"
+include "window-rule.kdl"
+include "noctalia.kdl"
