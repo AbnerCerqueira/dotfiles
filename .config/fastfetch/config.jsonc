@@ -3,7 +3,7 @@
   "logo": {
     "type": "small",
     "padding": {
-      "top": 1,
+      "top": 2,
     },
   },
   "display": {
@@ -22,6 +22,11 @@
       "keyColor": "yellow",
     },
     {
+      "type": "wm",
+      "key": "",
+      "keyColor": "yellow",
+    },
+    {
       "type": "display",
       "key": "󰍹",
       "keyColor": "blue",
@@ -29,12 +34,12 @@
     {
       "type": "cpu",
       "key": "󰻠",
-      "keyColor": "green",
+      "keyColor": "blue",
     },
     {
       "type": "gpu",
       "key": "󰍛",
-      "keyColor": "green",
+      "keyColor": "blue",
     },
     {
       "type": "memory",
