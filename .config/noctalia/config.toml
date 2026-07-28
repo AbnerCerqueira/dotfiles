@@ -51,5 +51,8 @@ open_near_click_control_center = true
 builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "ghostty", "hyprland", "niri", "qt" ]
 community_ids = [ "spicetify", "zen-browser", "vscode", "zed", "opencode" ]
 
+[widget.clock]
+format = "{:%H:%M - %d/%m/%Y}"
+
 [widget.workspaces]
 scale = 1.1000000000000001
