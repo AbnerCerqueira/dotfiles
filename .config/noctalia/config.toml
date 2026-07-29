@@ -25,21 +25,23 @@ enabled = true
 blurred_desktop = true
 
 [idle]
+behavior_order = ["lock", "screen-off", "suspend"]
+
 pre_action_fade_seconds = 2.0
 
 [idle.behavior.lock]
 timeout = 300
 action = "lock"
-enabled = true
+enabled = false
 
 [idle.behavior.screen-off]
 timeout = 660
 action = "screen_off"
-enabled = true
+enabled = false
 
 [idle.behavior.suspend]
 timeout = 900
-actions = "suspend"
+action = "lock_and_suspend"
 
 [shell]
 font_family = "JetBrains Mono SemiBold"
