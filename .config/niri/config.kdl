@@ -1,11 +1,12 @@
 spawn-at-startup "noctalia"
 spawn-at-startup "google-chrome-stable"
 spawn-at-startup "spotify-launcher"
-spawn-at-startup "openrgb -p ~/.config/OpenRGB/nsei.or"
+spawn-at-startup "zeditor"
 
 environment {
     GTK_IM_MODULE "simple"
     ELECTRON_OZONE_PLATFORM_HINT "auto"
+    QT_QPA_PLATFORMTHEME "qt6ct"
 }
 
 layout {
@@ -48,16 +49,17 @@ layout {
 
     tab-indicator {
         on
+        position "top"
         place-within-column
-        gap 5
-        width 6
+        gap 8
+        width 8
         gaps-between-tabs 6
         corner-radius 5
     }
 }
 
 hotkey-overlay {
-    // skip-at-startup
+    skip-at-startup
 }
 
 prefer-no-csd
