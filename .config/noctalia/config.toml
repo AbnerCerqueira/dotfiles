@@ -44,7 +44,7 @@ timeout = 900
 action = "lock_and_suspend"
 
 [shell]
-font_family = "JetBrains Mono SemiBold"
+font_family = "JetBrainsMono Nerd Font"
 
 [shell.panel]
 open_near_click_control_center = true
@@ -56,5 +56,13 @@ community_ids = [ "spicetify", "zen-browser", "vscode", "zed", "opencode" ]
 [widget.clock]
 format = "{:%H:%M - %d/%m/%Y}"
 
+[widget.keyboard_layout]
+enabled = false
+
+[widget.session]
+enabled = false
+
 [widget.workspaces]
 scale = 1.1000000000000001
+active_pill_size = 3.2000000000000002
+inactive_pill_size = 2.0
