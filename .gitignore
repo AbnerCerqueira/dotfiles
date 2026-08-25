@@ -2,3 +2,4 @@ wallpapers
 .vscode
 .config/hypr/noctalia.lua
 .config/niri/noctalia.kdl
+.config/niri/window-rule-custom.kdl
