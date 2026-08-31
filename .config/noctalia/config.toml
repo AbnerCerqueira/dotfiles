@@ -45,6 +45,7 @@ action = "lock_and_suspend"
 
 [shell]
 font_family = "JetBrainsMono Nerd Font"
+clipboard_auto_paste = "off"
 
 [shell.panel]
 open_near_click_control_center = true
