@@ -17,12 +17,12 @@ widget_spacing = 10
 width = 800
 
 [notification]
-enable_daemon = true
-layer = "top"
+layer = "overlay"
 
 [lockscreen]
 enabled = true
 blurred_desktop = true
+transition = []
 
 [idle]
 behavior_order = ["lock", "screen-off", "suspend"]
@@ -47,12 +47,38 @@ action = "lock_and_suspend"
 font_family = "JetBrainsMono Nerd Font"
 clipboard_auto_paste = "off"
 
+[shell.mpris]
+blacklist = [ "Chrome" ]
+
 [shell.panel]
 open_near_click_control_center = true
 
+[shell.launcher]
+default_view = "pinned"
+pinned = [
+    "google-chrome",
+    "spotify-launcher",
+    "heroic",
+    "steam",
+    "io.github.Faugus.faugus-launcher",
+    "t3code",
+    "dev.zed.Zed",
+    "org.qbittorrent.qBittorrent"
+]
+
+[plugins]
+enabled = [ "noctalia/notes" ]
+
+[theme]
+builtin = "Nord"
+community_palette = "Neon Surf"
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-rainbow"
+
 [theme.templates]
-builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "ghostty", "hyprland", "niri", "qt" ]
-community_ids = [ "spicetify", "zen-browser", "vscode", "zed", "opencode" ]
+builtin_ids = [ "btop", "cava", "gtk3", "gtk4", "ghostty", "hyprland", "luciole", "niri", "qt" ]
+community_ids = [ "spicetify", "zed", "fastfetch" ]
 
 [widget.clock]
 format = "{:%H:%M - %d/%m/%Y}"
@@ -67,3 +93,6 @@ enabled = false
 scale = 1.1000000000000001
 active_pill_size = 3.2000000000000002
 inactive_pill_size = 2.0
+
+[widget.notes]
+type = "noctalia/notes:notes"
