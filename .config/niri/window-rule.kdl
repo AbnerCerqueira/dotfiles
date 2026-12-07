@@ -16,7 +16,7 @@ window-rule {
 }
 
 window-rule {
-    match app-id="^(steam_app.*|gamescope|mpv)$" is-floating=false
+    match app-id=r#"^(steam_app.*|gamescope|mpv|.*\.exe)$"# is-floating=false
     variable-refresh-rate true
     open-fullscreen true
     default-column-width { proportion 1.0; }
