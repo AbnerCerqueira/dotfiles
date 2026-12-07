@@ -6,7 +6,7 @@ binds {
     Mod+return hotkey-overlay-title="Open a Terminal: ghostty" { spawn "ghostty"; }
     Mod+Space hotkey-overlay-title="Run an Application: noctalia" { spawn-sh "noctalia msg panel-toggle launcher"; }
     Mod+Alt+L hotkey-overlay-title="Lock the Screen: noctalia" { spawn-sh "noctalia msg session lock"; }
-    Mod+E { spawn "nautilus"; }
+    Mod+E { spawn "luciole"; }
     Mod+Q repeat=false { close-window; }
     Mod+Shift+V { spawn-sh "noctalia msg panel-toggle clipboard"; }
 
