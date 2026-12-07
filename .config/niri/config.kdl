@@ -1,7 +1,5 @@
 spawn-at-startup "noctalia"
-spawn-at-startup "google-chrome-stable"
-spawn-at-startup "spotify-launcher"
-spawn-at-startup "zeditor"
+spawn-at-startup "gnome-keyring-daemon" "--start" "--components=secrets,ssh"
 
 environment {
     GTK_IM_MODULE "simple"
